@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
+Allow: /category/
+Allow: /product/
+Allow: /blog/
+Allow: /cart
+Allow: /wishlist
 
-Sitemap: https://meghnin.wasmer.app/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://mustlookgenz.wasmer.app/sitemap.xml
