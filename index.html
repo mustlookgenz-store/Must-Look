@@ -850,7 +850,62 @@ onkeydown="if(event.key==='Enter'){doSearch(this.value)}">
 </div>
 </header>
 
-<main id="view" class="wrap"></main>
+<main id="view" class="wrap">
+  <!-- STATIC FALLBACK FOR CRAWLERS / GOOGLE ADSENSE / SEO BOTS
+       JS will completely replace this content after Firebase loads.
+       This guarantees bots never see an empty shop. -->
+  <noscript>
+    <div style="padding:24px 16px;text-align:center;max-width:560px;margin:0 auto">
+      <h1 style="font-size:22px;font-weight:700;margin-bottom:12px">Must Look — BD Streetwear & Casual Fashion</h1>
+      <p style="font-size:15px;line-height:1.7;color:#333;margin-bottom:16px">
+        বাংলাদেশের সাতক্ষীরা থেকে পরিচালিত অনলাইন স্ট্রিটওয়্যার ও ক্যাজুয়াল ফ্যাশন শপ।
+        পুরুষদের ফ্লোরাল এমব্রয়ডারি হেনলি নেক শার্ট, ১০০% কটন টি-শার্ট, জ্যাকেট ও প্রতিদিনের ফ্যাশন আইটেম।
+        সারা বাংলাদেশে হোম ডেলিভারি।
+      </p>
+      <p style="font-size:13px;color:#666">এই সাইটটি সম্পূর্ণভাবে ব্যবহার করতে JavaScript চালু করুন।</p>
+    </div>
+  </noscript>
+
+  <div id="staticFallback" style="padding:12px 0 30px">
+    <div style="margin-bottom:18px">
+      <h1 style="font-size:20px;font-weight:700;letter-spacing:-0.3px;margin-bottom:6px">Must Look — Premium Streetwear</h1>
+      <p style="font-size:14px;color:#555;line-height:1.6">
+        বাংলাদেশের সেরা ক্যাজুয়াল ও স্ট্রিটওয়্যার কালেকশন। ১০০% কটন, ফ্লোরাল এমব্রয়ডারি হেনলি নেক শার্ট, সুইটার টি-শার্ট ও আরও অনেক কিছু। সারা দেশে হোম ডেলিভারি।
+      </p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px">
+      <div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e8e8e8;box-shadow:0 1px 3px rgba(0,0,0,.04)">
+        <img src="https://i.ibb.co/hFp4SCQJ/849790ba-13ae-4bec-baa8-bfb68cf03797.jpg" alt="Must Look Premium Shirt" width="300" height="300" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover;display:block">
+        <div style="padding:10px 10px 12px">
+          <div style="font-size:13px;font-weight:600;line-height:1.35;height:36px;overflow:hidden">Premium Checkered Shirt</div>
+          <div style="color:#1a1a1a;font-weight:700;font-size:15px;margin-top:6px">৳ 1,250</div>
+        </div>
+      </div>
+      <div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e8e8e8;box-shadow:0 1px 3px rgba(0,0,0,.04)">
+        <img src="https://i.ibb.co/0VGvwMxd/763119968-122104409847417827-2995982300889544720-n.jpg" alt="Gen-Z Gents Collection" width="300" height="300" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover;display:block">
+        <div style="padding:10px 10px 12px">
+          <div style="font-size:13px;font-weight:600;line-height:1.35;height:36px;overflow:hidden">Casual Streetwear Tee</div>
+          <div style="color:#1a1a1a;font-weight:700;font-size:15px;margin-top:6px">৳ 890</div>
+        </div>
+      </div>
+      <div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e8e8e8;box-shadow:0 1px 3px rgba(0,0,0,.04)">
+        <img src="https://i.ibb.co/ZRtVkGC3/1000290363-1.png" alt="Must Look Logo Product" width="300" height="300" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover;display:block">
+        <div style="padding:10px 10px 12px">
+          <div style="font-size:13px;font-weight:600;line-height:1.35;height:36px;overflow:hidden">Floral Embroidery Henley</div>
+          <div style="color:#1a1a1a;font-weight:700;font-size:15px;margin-top:6px">৳ 1,450</div>
+        </div>
+      </div>
+      <div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e8e8e8;box-shadow:0 1px 3px rgba(0,0,0,.04)">
+        <img src="https://i.ibb.co/hFp4SCQJ/849790ba-13ae-4bec-baa8-bfb68cf03797.jpg" alt="Must Look Casual Wear" width="300" height="300" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover;display:block">
+        <div style="padding:10px 10px 12px">
+          <div style="font-size:13px;font-weight:600;line-height:1.35;height:36px;overflow:hidden">100% Cotton Sweater Tee</div>
+          <div style="color:#1a1a1a;font-weight:700;font-size:15px;margin-top:6px">৳ 1,150</div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:20px;font-size:13px;color:#737373">লোড হচ্ছে… সম্পূর্ণ কালেকশন দেখতে অপেক্ষা করুন</p>
+  </div>
+</main>
 
 <nav class="bottom-nav">
 <button class="bn-item" data-nav="home" onclick="go('/home')">
@@ -1289,6 +1344,7 @@ if (dc) dc.textContent = bn(c);
 }
 
 let ALL_PRODUCTS = [];
+let DATA_LOADED = false;  // true only after Firebase finishes loading
 let ALL_ARTICLES = [];
 let BLOG_CATEGORIES = ["Men's Fashion","Style Guide","Fashion Trends","Outfit Ideas","Grooming"];
 let ALL_CATEGORIES = [];
@@ -1345,7 +1401,7 @@ return typeof v === 'number' ? v : null;
 }
 
 window.addEventListener('pagehide', () => {
-try { saveScrollPosition(location.hash || '#/home', window.scrollY || 0); saveNow(); } catch(e){}
+try { saveScrollPosition(location.pathname || '/', window.scrollY || 0); saveNow(); } catch(e){}
 });
 
 /* ==========================================================================
@@ -1391,14 +1447,31 @@ const en = String(str).replace(/[০-৯]/g, d => String(bnDigits.indexOf(d)));
 return Number(en);
 }
 
-function go(path){
-const currentHash = location.hash || '#/home';
-const targetHash = '#' + path;
-if (currentHash !== targetHash){
-saveScrollPosition(currentHash, window.scrollY || window.pageYOffset || 0);
-}
-if (location.hash === targetHash) render();
-else location.hash = targetHash;
+function go(path, replace = false){
+  // Normalize path
+  if (!path) path = '/';
+  if (!path.startsWith('/')) path = '/' + path;
+  if (path === '/home') path = '/';
+
+  const current = (location.pathname || '/') + (location.search || '');
+  const target = path;
+
+  if (current === target || current === target + '/') {
+    render();
+    return;
+  }
+
+  // Save scroll position of previous page
+  try {
+    saveScrollPosition(location.pathname || '/', window.scrollY || window.pageYOffset || 0);
+  } catch(e){}
+
+  if (replace) {
+    history.replaceState({ path: target }, '', target);
+  } else {
+    history.pushState({ path: target }, '', target);
+  }
+  render();
 }
 window.go = go;
 
@@ -1983,7 +2056,7 @@ toast(`⚠️ স্টকে সর্বোচ্চ ${bn(stock)} পিস �
 } else {
 toast('কার্টে যোগ হয়েছে', 'ok');
 }
-if (parseHash().parts[0] === 'cart') render();
+if (parsePath().parts[0] === 'cart') render();
 }
 
 /* ✅ FIX 6: Targeted DOM update — no full re-render */
@@ -2073,19 +2146,92 @@ toast('তুলনার জন্য যোগ হয়েছে', 'ok');
 save(); render();
 }
 
+
+/* ==========================================================================
+🔖 DYNAMIC META TAGS + JSON-LD (SEO)
+========================================================================== */
+function updateMetaTags({ title, description, image, url, product }) {
+  if (title) document.title = title;
+
+  const set = (name, content, isProp = false) => {
+    if (!content) return;
+    const attr = isProp ? 'property' : 'name';
+    let el = document.querySelector(`meta[${attr}="${name}"]`);
+    if (!el) {
+      el = document.createElement('meta');
+      el.setAttribute(attr, name);
+      document.head.appendChild(el);
+    }
+    el.setAttribute('content', String(content).slice(0, 300));
+  };
+
+  set('description', description);
+  set('og:title', title, true);
+  set('og:description', description, true);
+  set('og:image', image, true);
+  set('og:url', url, true);
+  set('og:type', product ? 'product' : 'website', true);
+  set('twitter:card', 'summary_large_image');
+  set('twitter:title', title);
+  set('twitter:description', description);
+  set('twitter:image', image);
+
+  // Remove old JSON-LD
+  const old = document.getElementById('product-jsonld');
+  if (old) old.remove();
+
+  if (product) {
+    const ld = document.createElement('script');
+    ld.id = 'product-jsonld';
+    ld.type = 'application/ld+json';
+    const price = Number(product.salePrice || product.price || 0);
+    ld.textContent = JSON.stringify({
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": product.name || '',
+      "image": Array.isArray(product.images) && product.images[0] ? product.images[0] : (product.image || image || ''),
+      "description": (product.description || product.name || '').slice(0, 300),
+      "sku": product.id || '',
+      "brand": { "@type": "Brand", "name": (typeof brandTitle === 'function' ? brandTitle() : 'Must Look') },
+      "offers": {
+        "@type": "Offer",
+        "url": url || location.href,
+        "priceCurrency": "BDT",
+        "price": price,
+        "availability": (Number(product.stock) > 0) ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+        "itemCondition": "https://schema.org/NewCondition"
+      }
+    });
+    document.head.appendChild(ld);
+  }
+}
+window.updateMetaTags = updateMetaTags;
+
 /* ==========================================================================
 🧭 ROUTER
 ========================================================================== */
-function parseHash(){
-const raw = location.hash.replace(/^#/, '') || '/home';
-const [path, qs] = raw.split('?');
-const parts = path.split('/').filter(Boolean);
-const query = {};
-(qs||'').split('&').filter(Boolean).forEach(kv=>{
-const [k,v] = kv.split('=');
-query[safeDecode(k)] = safeDecode(v);
-});
-return { parts, query, path };
+function parsePath(){
+  // Auto-redirect old hash URLs to clean URLs (SEO)
+  if (location.hash && location.hash.startsWith('#/')) {
+    const clean = location.hash.slice(1) || '/';
+    history.replaceState(null, '', clean);
+  }
+
+  let path = location.pathname || '/';
+  // remove trailing slash (except root)
+  if (path.length > 1 && path.endsWith('/')) path = path.slice(0, -1);
+
+  const qs = location.search ? location.search.slice(1) : '';
+  const parts = path.split('/').filter(Boolean);
+  const query = {};
+  (qs || '').split('&').filter(Boolean).forEach(kv => {
+    const [k, v] = kv.split('=');
+    query[safeDecode(k)] = safeDecode(v);
+  });
+
+  // default to home when root
+  if (parts.length === 0) parts.push('home');
+  return { parts, query, path: '/' + parts.join('/') };
 }
 
 let heroTimer = null, cdTimer = null;
@@ -2094,7 +2240,7 @@ const HIDE_NAV_PAGES = ['product', 'search', 'checkout', 'success', 'order', 're
 function render(){
 // Stop live viewers ticker when leaving product page
 if (typeof stopLiveViewersTicker === 'function') stopLiveViewersTicker();
-const { parts, query } = parseHash();
+const { parts, query } = parsePath();
 const view = $('#view');
 const page = parts[0] || 'home';
 if (heroTimer){ clearInterval(heroTimer); heroTimer = null; }
@@ -2133,7 +2279,23 @@ try {
 switch(page){
 case 'home': view.innerHTML = renderHome(); afterHome(); break;
 case 'category': view.innerHTML = renderCategory(parts[1]||'all'); break;
-case 'product': view.innerHTML = renderProduct(parts[1]); afterProduct(parts[1]); break;
+case 'product':
+  view.innerHTML = renderProduct(parts[1]);
+  afterProduct(parts[1]);
+  {
+    const p = getProduct(parts[1]);
+    if (p) {
+      const img = (p.images && p.images[0]) ? p.images[0] : (p.image || '');
+      updateMetaTags({
+        title: (p.name || 'পণ্য') + ' — ' + brandTitle(),
+        description: (p.description || p.name || 'Must Look product').replace(/<[^>]+>/g,'').slice(0, 160),
+        image: typeof fixImgUrl === 'function' ? fixImgUrl(img) : img,
+        url: location.href,
+        product: p
+      });
+    }
+  }
+  break;
 case 'blog':
   if (parts[1] && parts[1] !== 'all') {
     view.innerHTML = renderArticle(parts[1]);
@@ -2171,17 +2333,17 @@ view.innerHTML = `<div class="empty-state" style="padding-top:60px"><h3>কি�
 renderCatStrip(page, parts[1]);
 updateBadges();
 
-const hash = location.hash || '#/home';
+const currentPath = location.pathname || '/';
 let restoreY = 0;
 if (page !== 'product') {
-const savedY = getSavedScroll(hash);
+const savedY = getSavedScroll(currentPath);
 if (typeof savedY === 'number' && savedY > 0) restoreY = savedY;
 }
 requestAnimationFrame(() => {
 requestAnimationFrame(() => { window.scrollTo(0, restoreY); });
 });
 }
-window.addEventListener('hashchange', render);
+window.addEventListener('popstate', () => render());
 
 function renderCatStrip(page, catId){
 const strip = $('#catStrip');
@@ -2204,13 +2366,32 @@ return `<button class="cat-chip ${isActive?'active':''}" data-goto="/category/${
 🏠 HOME
 ========================================================================== */
 function renderHome(){
-if (ALL_PRODUCTS.length === 0 && ALL_CATEGORIES.length === 0 && HERO_BANNERS.length === 0 && VIDEO_BANNERS.length === 0){
-return `<div class="empty-state" style="padding-top:80px">
+  // Skeleton while Firebase is still loading – crawlers & AdSense never see empty message
+  if (!DATA_LOADED) {
+    return `
+    <div style="padding:16px 0 30px">
+      <div style="height:158px;border-radius:18px;background:linear-gradient(90deg,#f0f0f0 25%,#e8e8e8 50%,#f0f0f0 75%);background-size:200% 100%;animation:sk 1.3s ease infinite;margin-bottom:18px"></div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px">
+        ${[1,2,3,4,5,6].map(()=>`<div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e8e8e8">
+          <div style="aspect-ratio:1;background:linear-gradient(90deg,#f0f0f0 25%,#e8e8e8 50%,#f0f0f0 75%);background-size:200% 100%;animation:sk 1.3s ease infinite"></div>
+          <div style="padding:10px 10px 12px">
+            <div style="height:13px;width:85%;background:#eee;border-radius:6px;margin-bottom:8px"></div>
+            <div style="height:16px;width:45%;background:#eee;border-radius:6px"></div>
+          </div>
+        </div>`).join('')}
+      </div>
+    </div>
+    <style>@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}</style>`;
+  }
+
+  // Real empty state – only after data has finished loading
+  if (ALL_PRODUCTS.length === 0 && ALL_CATEGORIES.length === 0 && HERO_BANNERS.length === 0 && VIDEO_BANNERS.length === 0){
+    return `<div class="empty-state" style="padding-top:80px">
 <div class="es-ico">${ICO.box}</div>
 <h3>এখনো কোনো পণ্য নেই</h3>
 <p>অ্যাডমিন প্যানেল থেকে পণ্য যোগ করুন।<br>পণ্য যোগ করার সাথে সাথে এখানে দেখাবে।</p>
 </div>`;
-}
+  }
 const flashProducts = ALL_PRODUCTS.filter(p => p.badge === 'Flash Sale' && p.stock > 0).slice(0, 6);
 const bestSelling = smartSearchProducts('', { sort:'popular', inStock:true }).slice(0, 10);
 const newArrivals = smartSearchProducts('', { sort:'newest', inStock:true }).slice(0, 10);
@@ -2641,7 +2822,7 @@ filterState.rating = r ? Number(r.value) : null;
 closeSheet();
 invalidateSearchCache();
 
-const { parts } = parseHash();
+const { parts } = parsePath();
 const catId = parts[1] || 'all';
 const list = smartSearchProducts('', { category: catId, ...filterState });
 const grid = $('#catGrid');
@@ -3007,7 +3188,7 @@ pdState.color = colorName;
 const lbl = $('#selColor');
 if (lbl) lbl.textContent = colorName;
 
-const id = parseHash().parts[1];
+const id = parsePath().parts[1];
 const p = getProduct(id);
 if (!p) return;
 const colorImg = getImageForColor(p, colorName);
@@ -3044,7 +3225,7 @@ if (lbl) lbl.textContent = value;
 window.pickSize = pickSize;
 
 function pdQty(delta){
-const p = getProduct(parseHash().parts[1]);
+const p = getProduct(parsePath().parts[1]);
 if (!p) return;
 const stock = Number(p.stock) || 0;
 if (stock <= 0){ toast('পণ্যটি স্টকে নেই', 'err'); return; }
@@ -3163,7 +3344,7 @@ let _lbImages = [], _lbIdx = 0, _lbScale = 1;
 let _lbStartX = 0, _lbStartY = 0, _lbTranslate = { x:0, y:0 };
 
 function openLightbox(idx){
-const id = parseHash().parts[1];
+const id = parsePath().parts[1];
 const p = getProduct(id);
 if (!p) return;
 _lbImages = getProductImages(p);
@@ -3294,7 +3475,7 @@ reviewListener = db.collection('products').doc(productId).collection('reviews')
 reviewRetryCount = 0;
 currentProductReviews = [];
 snap.forEach(d => currentProductReviews.push({ id: d.id, ...d.data() }));
-const cur = parseHash();
+const cur = parsePath();
 if (cur.parts[0] === 'product' && cur.parts[1] === productId) renderProductReviewsOnly(productId);
 }, err => {
 reviewRetryCount++;
@@ -3466,7 +3647,7 @@ if (!S.reviewedProducts.includes(productId)) S.reviewedProducts.push(productId);
 save(); closeSheet();
 toast('✅ রিভিউ সাবমিট হয়েছে — ধন্যবাদ!', 'ok');
 setTimeout(() => {
-const cur = parseHash();
+const cur = parsePath();
 if (cur.parts[0] === 'product' && cur.parts[1] === productId) loadProductReviewsRealtime(productId);
 }, 1200);
 }
@@ -3491,11 +3672,11 @@ questionsListener = db.collection('products').doc(productId).collection('questio
 .onSnapshot(snap => {
 currentProductQuestions = [];
 snap.forEach(d => currentProductQuestions.push({ id: d.id, ...d.data() }));
-const cur = parseHash();
+const cur = parsePath();
 if (cur.parts[0] === 'product' && cur.parts[1] === productId) renderProductQuestionsOnly(productId);
 }, err => {
 console.warn('[Q&A] listener error:', err);
-setTimeout(() => { if (parseHash().parts[1] === productId) startQuestionsListener(productId); }, 4000);
+setTimeout(() => { if (parsePath().parts[1] === productId) startQuestionsListener(productId); }, 4000);
 });
 } catch(e){}
 }
@@ -3563,7 +3744,7 @@ ${siteFooter()}`;
 function onSearchFocus(){ document.body.classList.add('nav-hidden'); }
 function onSearchBlur(){
 setTimeout(()=>{
-const { parts } = parseHash();
+const { parts } = parsePath();
 if (!HIDE_NAV_PAGES.includes(parts[0] || 'home')) document.body.classList.remove('nav-hidden');
 const box = $('#suggestBox');
 if (box && !document.activeElement.closest('.suggest')) box.classList.add('hide');
@@ -4564,7 +4745,7 @@ _successRetry = 0;
 return `<div class="empty-state"><h3>অর্ডার লোড করা যাচ্ছে না</h3><p>ইন্টারনেট চেক করে আবার চেষ্টা করুন</p><button class="btn btn-primary" onclick="go('/home')">হোমে ফিরুন</button></div>`;
 }
 _successRetry++;
-setTimeout(() => { if (parseHash().parts[0] === 'success') render(); }, 900);
+setTimeout(() => { if (parsePath().parts[0] === 'success') render(); }, 900);
 return `<div class="empty-state"><div class="es-ico">${ICO.box}</div><h3>অর্ডার লোড হচ্ছে...</h3><div class="spinner" style="width:32px;height:32px;border:3px solid #e5e5e5;border-top-color:#1a1a1a;margin:20px auto 0"></div></div>`;
 }
 _successRetry = 0;
@@ -4700,7 +4881,7 @@ toast(`অর্ডার ${o.id}: ${label}`, o.status === 'cancelled' ? 'err' :
 }
 prevOrderStatusMap[o.id] = o.status;
 });
-const page = parseHash().parts[0];
+const page = parsePath().parts[0];
 if (['orders','order','success','account'].includes(page)) render();
 }, err => console.warn('[GuestOrders] error:', err));
 } catch(e){}
@@ -5231,7 +5412,7 @@ save();
 }
 } catch(e){}
 
-const page = parseHash().parts[0];
+const page = parsePath().parts[0];
 if (page !== 'checkout'){ S.checkout.step = 4; save(); go('/checkout'); }
 pendingOrderResumeTimer = setTimeout(() => {
 if (auth && auth.currentUser) placeOrder();
@@ -5527,7 +5708,7 @@ if (currentInput && currentInput.value !== curVal) currentInput.value = curVal;
 /* ✅ FIX 4: Retry with backoff on network error */
 console.warn('[Chat] listener error:', err);
 setTimeout(() => {
-if (parseHash().parts[0] === 'chat') startChatListener(phone);
+if (parsePath().parts[0] === 'chat') startChatListener(phone);
 }, 4000);
 });
 } catch(e){ console.warn('[Chat] start error:', e); }
@@ -6007,9 +6188,14 @@ if (cached){ settings = Object.assign({}, DEFAULT_SETTINGS, cached); applySettin
 rebuildLookupMaps();
 rebuildFuseIndex();
 } finally {
-const loader = $('#loadingOverlay');
-if (loader) setTimeout(()=>loader.classList.add('hide'), 300);
-renderDrawer();
+  DATA_LOADED = true;
+  const loader = $('#loadingOverlay');
+  if (loader) setTimeout(()=>loader.classList.add('hide'), 300);
+  renderDrawer();
+  // Re-render home so skeleton disappears and real products appear
+  try {
+    if ((parsePath().parts[0] || 'home') === 'home') render();
+  } catch(e){}
 }
 }
 
@@ -6037,7 +6223,7 @@ productListenerDebounce = setTimeout(() => {
 rebuildLookupMaps();
 rebuildFuseIndex();
 invalidateSearchCache();
-const page = parseHash().parts[0];
+const page = parsePath().parts[0];
 if (['home','category','search'].includes(page)) render();
 }, 800);
 }, err => console.warn('[Products] realtime error:', err));
@@ -6052,7 +6238,7 @@ settingsListener = db.collection('settings').doc('store').onSnapshot(snap => {
 if (snap.exists){
 settings = Object.assign({}, DEFAULT_SETTINGS, snap.data());
 applySettings();
-const page = parseHash().parts[0];
+const page = parsePath().parts[0];
 if (['home','checkout','cart'].includes(page)) render();
 }
 }, err => console.warn('[Settings] listener error:', err));
@@ -6100,7 +6286,7 @@ toast(`অর্ডার ${o.id}: ${label}`, o.status === 'cancelled' ? 'err' :
 }
 prevOrderStatusMap[o.id] = o.status;
 });
-const page = parseHash().parts[0];
+const page = parsePath().parts[0];
 if (['orders','order','success','account'].includes(page)) render();
 }, err => console.warn('[UserOrders] listener error:', err));
 } catch(e){ console.warn('[UserOrders] start error:', e); }
